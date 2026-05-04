@@ -5,8 +5,10 @@ Interactive p5.js piece: a family portrait slowly crossfades into an identical c
 ## Replace the art
 
 1. Export two images with the **same pixel dimensions**:
-   - `assets/portrait-original.jpg` — full family portrait  
-   - `assets/portrait-featureless.jpg` — same frame, features removed  
+   - `assets/portrait-original.png` — full family portrait  
+   - `assets/portrait-featureless.png` — same frame, features removed  
+
+   (JPEG is fine too; keep paths in sync with `sketch.js` `preload`.)
 
 2. Replace `assets/cover.jpg` with your marketplace preview (JPEG/PNG/GIF per Teia docs).
 
