@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta property="og:image" content="assets/cover.jpg" />
+  <title>Fading Faces</title>
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: #000;
+    }
+    main {
+      display: block;
+      width: 100%;
+      height: 100%;
+    }
+    canvas {
+      display: block;
+      vertical-align: top;
+    }
+    #time-debug-slider {
+      display: none;
+      position: fixed;
+      left: 20px;
+      right: 20px;
+      bottom: 24px;
+      width: calc(100% - 40px);
+      z-index: 10;
+      box-sizing: border-box;
+    }
+    #time-debug-slider.visible {
+      display: block;
+    }
+  </style>
+</head>
+<body>
+  <main id="sketch-container"></main>
+  <input
+    id="time-debug-slider"
+    type="range"
+    min="0"
+    max="1000"
+    step="1"
+    value="0"
+    aria-label="Simulated transition progress (debug)"
+  />
+  <script src="lib/p5.min.js"></script>
+  <script src="sketch.js"></script>
+</body>
+</html>
